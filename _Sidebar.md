@@ -4,7 +4,7 @@
 
 # How things work
 - Tagging
-- Named Destinations
+- [Named Destinations](https://github.com/vidick/mipstar/wiki/Named-Destinations)
 - [Updater Script (update.py)](https://github.com/vidick/mipstar/wiki/Updater-Script-(update.py))
 - [Page Previews](https://github.com/vidick/mipstar/wiki/Page-Previews)
 - [Margin Footnotes](https://github.com/vidick/mipstar/wiki/Margin-Footnotes)
