@@ -3,5 +3,6 @@
 - [File Structure](https://github.com/vidick/mipstar/wiki/File-Structure)
 
 # How things work
+- [Updater Script (update.py)](https://github.com/vidick/mipstar/wiki/Updater-Script-(update.py))
 - [Page Previews](https://github.com/vidick/mipstar/wiki/Page-Previews)
 -
