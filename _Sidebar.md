@@ -3,7 +3,7 @@
 - [File Structure](https://github.com/vidick/mipstar/wiki/File-Structure)
 
 # How things work
-- Tagging
+- [Tagging](https://github.com/vidick/mipstar/wiki/Tagging)
 - [Named Destinations](https://github.com/vidick/mipstar/wiki/Named-Destinations)
 - [Updater Script (update.py)](https://github.com/vidick/mipstar/wiki/Updater-Script-(update.py))
 - [Page Previews](https://github.com/vidick/mipstar/wiki/Page-Previews)
