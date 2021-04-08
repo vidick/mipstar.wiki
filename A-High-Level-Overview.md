@@ -4,8 +4,9 @@ This page serves to give a general overview of how all the components of the MIP
 2. LaTeX Label Tagger (`tagger.py`)
 3. `make_book`/`make_doc`
 4. PlasTeX (LaTeX-to-HTML Renderer)
-5. Gerby Backend
-6. Updater Script
+5. PDF Generation
+6. Gerby Backend
+7. Updater Script
 
 The following sections describe the flow of actions that the server performs when the website needs to be updated (_e.g._, a contributor has made changes/additions to some of the LaTeX documents).
 
