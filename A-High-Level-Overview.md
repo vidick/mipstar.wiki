@@ -22,4 +22,14 @@ After the documents are tagged, they are combined into a single document. There 
 `make_book.py` also consolidates all the documents into one file (`make_doc.tex`); however, the resulting file serves a different purpose. In particular, `make_doc.tex` is processed by PlasTeX, which converts the chapters, sections, theorems, etc. into HTML documents. Because PlasTeX has limited support for LaTeX packages, many packages in the preamble.tex are stripped out in the consolidation process, so as to not cause issues with rendering later on.
 
 ## PlasTeX Rendering
-After the documents are tagged and consolidated, plasTeX is run to convert `make_doc.tex` into a series of HTML files, which will ultimately be displayed on the website. PlasTeX generates HTML files for each part, chapter, section, subsection, definition, theorem, lemma, fact, equation, and proof.
+After the documents are tagged and consolidated, plasTeX is run to convert `make_doc.tex` into a series of HTML files, which will ultimately be displayed on the website. PlasTeX generates HTML files for each: 
+-part
+-chapter
+-section
+-subsection
+-definition
+-theorem
+-lemma
+-fact
+-equation
+-proof
