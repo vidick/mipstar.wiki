@@ -34,3 +34,9 @@ After the documents are tagged and consolidated, plasTeX is run to convert `make
 - fact
 - equation
 - proof
+
+## PDF Generation
+
+## Gerby Backend
+
+## Updater Script
