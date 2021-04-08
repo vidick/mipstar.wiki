@@ -39,6 +39,6 @@ After the documents are tagged and consolidated, plasTeX is run to convert `make
 When PlasTeX finishes rendering, the next step is to generate PDFs for each corresponding chapter document, as well as the entire "book." In this PDF generation step, invisible tag anchors are also added to each LaTeX document; this enables the View As PDF button on the website to automatically jump to the correct section. This "invisible tagging" is done in the `pdf_tagger.py` file.
 
 ## Gerby Backend
-Finally, when the rendering and PDF generation steps are completed, the website's Gerby backend component regenerates its database of tags, to account for any updates in new tags that have been found by the tagger (see ).
+Finally, when the rendering and PDF generation steps are completed, the website's Gerby backend component regenerates its database of tags, to account for any updates in new tags that have been found by the tagger (see [The Tag System](https://github.com/vidick/mipstar/wiki/A-High-Level-Overview#the-tag-system)).
 
 ## Updater Script
