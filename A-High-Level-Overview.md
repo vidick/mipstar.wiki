@@ -23,13 +23,13 @@ After the documents are tagged, they are combined into a single document. There 
 
 ## PlasTeX Rendering
 After the documents are tagged and consolidated, plasTeX is run to convert `make_doc.tex` into a series of HTML files, which will ultimately be displayed on the website. PlasTeX generates HTML files for each: 
--part
--chapter
--section
--subsection
--definition
--theorem
--lemma
--fact
--equation
--proof
+- part
+- chapter
+- section
+- subsection
+- definition
+- theorem
+- lemma
+- fact
+- equation
+- proof
