@@ -1,1 +1,1 @@
-TODO
+Margin footnotes are the notes that appear in the right margins of pages on the website. They are generated on the fly; when a user clicks on a particular chapter/section/etc., the server will insert the footnote directly in the right margin space where it is referenced.
