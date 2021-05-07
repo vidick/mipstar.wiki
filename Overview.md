@@ -41,4 +41,4 @@ When PlasTeX finishes rendering, the next step is to generate PDFs for each corr
 Finally, when the rendering and PDF generation steps are completed, the website's Gerby backend component regenerates its database of tags, to account for any updates in existing tags or new tags that have been found by the tagger (see [The Tag System](https://github.com/vidick/mipstar/wiki/A-High-Level-Overview#the-tag-system) for more info).
 
 ## Updater Script
-The role of the updater script `update.py` is to check if there have been any edits made to the LaTeX documents and re-render the website based on the new changes; the flow of actions described above explain the steps the updater script performs when updating the website. For more technical details see 
+The role of the updater script `update.py` is to check if there have been any edits made to the LaTeX documents and re-render the website based on the new changes; the flow of actions described above explain the steps the updater script performs when updating the website. For more technical details see [Updater Script](https://github.com/vidick/mipstar/wiki/Updater-Script-(update.py)).
