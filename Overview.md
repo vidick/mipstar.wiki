@@ -10,7 +10,7 @@ This page serves to give a general overview of how all the components of the MIP
 The following sections describe the flow of actions that the server performs when the website needs to be updated (_e.g._, a contributor has made changes/additions to some of the LaTeX documents).
 
 ## The Tag System
-When a new version of the website needs to be generated, the LaTeX documents are "tagged" by the LaTeX Label Tagger. In this process, the Tagger will read through all the .tex files and find every occurrence of a label command (`\label{}`). Then, it will assign each one of these labels a unique 4 digit alphanumeric identifier, which are called **tags**. These identifiers form the basis of links on the website, where each chapter, section, theorem, etc. is referenced by its tag; this tag system also allows items to retain a permalink. Every tag and its LaTeX label are stored in a root-level file called `tags`.
+When a new version of the website needs to be generated, the LaTeX documents are "tagged" by the LaTeX Label Tagger. In this process, the Tagger will read through all the .tex files and find every occurrence of a label command (`\label{}`). Then, it will assign each one of these labels a unique 4 digit alphanumeric identifier, which are called _**tags**_. These identifiers form the basis of links on the website, where each chapter, section, theorem, etc. is referenced by its tag; this tag system also allows items to retain a permalink. Every tag and its LaTeX label are stored in a root-level file called `tags`.
 
 ## `make_book`/`make_doc`
 After the documents are tagged, they are combined into a single document. There are two scripts that accomplish this: `make_book.py` and `make_doc.py`. 
