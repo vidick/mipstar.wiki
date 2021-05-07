@@ -1,1 +1,1 @@
-TODO
+Currently, the way the updater script works is that it establishes an ssh connection with the website server via [Paramiko](http://www.paramiko.org/) and executes different Python scripts located in the root directory of this repository (_e.g.,_ ).
