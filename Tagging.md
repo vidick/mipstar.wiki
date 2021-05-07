@@ -1,1 +1,1 @@
-TODO
+Tagging the labeled parts of every LaTeX document is accomplished by the Python script `tagger.py`. This script is used to update the list of tags (stored in the root-level file `tags`) right before plasTeX renders the LaTeX documents into HTML. 
