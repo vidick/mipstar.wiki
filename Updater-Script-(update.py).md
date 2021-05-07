@@ -1,3 +1,4 @@
 The updater script works by establishing an ssh connection with the website server via [Paramiko](http://www.paramiko.org/) and executing different Python scripts located in the root directory of this repository (_e.g.,_ `tagger.py`, `make_doc.py`, `make_book.py`, `make_pdfs.py`, `pdf_tagger.py`, `add_previews.py`). Currently, this script has to be run manually every time a contributor wants to update the website with new edits, but eventually, it will be transitioned to being run automatically using GitHub Actions.
 
-# Checking for differences
+## Checking for differences
+When the updater script is run by a user, in order to determine if LaTeX documents need to be re-rendered by plasTeX, the `git fetch` command is performed, followed by `git diff` to check if there have been changes made to any of the LaTeX files since the last time the updater script was run.
