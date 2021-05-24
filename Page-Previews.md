@@ -1,1 +1,1 @@
-TODO
+Page previews allow readers of the website to get a quick preview of referenced sections, theorems, lemmas, etc. They are generated in the updater script (`update.py`) every time the website is updated.
