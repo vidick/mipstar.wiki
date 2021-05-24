@@ -6,4 +6,4 @@ When the updater script is run by a user, in order to determine if LaTeX documen
 If differences are found, then the script performs a `git merge` to merge the changes on GitHub with the files on the website server. Afterward, additional steps are performed to re-render the website, regenerate the website's PDF files and update its tag database. If no differences are found, then the updater script skips the re-rendering step (this can be overridden adding the optional `-f` flag when running the script in the terminal).
 
 ## GitHub Actions
-A GitHub Actions task has been configured to trigger every time a contributor pushes to the master branch. This task installs the updater script's dependencies onto a remote Ubuntu server and performs the steps of updating the website.
+A GitHub Actions [task](https://github.com/vidick/mipstar/blob/master/.github/workflows/main.yml) has been configured to trigger every time a contributor pushes to the master branch. This task installs the updater script's dependencies onto a remote Ubuntu server and updates the website.
