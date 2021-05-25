@@ -9,3 +9,6 @@ On the HTML side of things, a `div` element with the class `preview-body` is pla
 
 ## The JavaScript Component
 The JavaScript component serves to detect when the reader hovers over a reference link. When this occurs, the JavaScript component will unhide the preview body and position it properly, so that it appears in the right margin of the containing paragraph.
+
+## Work-in-Progress
+Currently, there isn't a good way of determining if the page preview body will take up more vertical space than is available (e.g., if a reference is close to the bottom of the page, it might be cut off if there is not enough vertical space left to accommodate it). Ideally, we would like the preview body to reposition accordingly based on available space.
