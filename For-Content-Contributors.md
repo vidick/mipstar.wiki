@@ -1,0 +1,1 @@
+In general, it is a good idea to label sections, theorems, definitions, equations, etc. that you add, using the `\label` command.
