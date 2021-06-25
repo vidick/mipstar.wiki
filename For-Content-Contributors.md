@@ -9,7 +9,7 @@ Here, `[item-type]` and `[name]` are placeholders.
 - `[item-type]` should be any of the following: `definition`, `example`, `exercise`, `lemma`, `proposition`, `remark`, `remarks`, `situation`, `theorem`, `section`, `subsection`. 
 - `[name]` can be anything you want, though we have adopted a convention of separating each word in the name by a dash (-).
 
-If you would like to reference something in another chapter, please use the following format:
+If you would like to reference a labeled item from another chapter, please use the following format:
 
 `\label{[chapter]-[item-type]-[name]}`
 
