@@ -1,1 +1,1 @@
-In general, it is a good idea to label sections, theorems, definitions, equations, etc. that you add, using the `\label` command.
+In general, it is a good idea to label sections, theorems, definitions, equations, etc. that you add, using the `\label` command. This is because the MIP* website operates on a tag-based system, and in order to properly update the table of contents and chapters, new additions should be labeled.
