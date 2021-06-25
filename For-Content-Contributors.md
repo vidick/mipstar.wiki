@@ -14,6 +14,8 @@ If you would like to reference a labeled item from another chapter, please use t
 `\label{[chapter]-[item-type]-[name]}`
 
 Here, `[chapter]`, `[item-type]`, and `[name]` are placeholders.
+
+Following these labeling formats is important, as it ensures that the items are properly tagged and added to the MIP* website database.
 - `[chapter]` is the name of the .tex file in which the item you are referencing resides.
 - `[item-type]` should be the item type of the labeled item in that chapter.
 - `[name]` is the name of the labeled item in that chapter.
