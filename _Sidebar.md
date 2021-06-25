@@ -1,6 +1,7 @@
 # Getting started
 - [Home](https://github.com/vidick/mipstar/wiki)
 - [File Structure](https://github.com/vidick/mipstar/wiki/File-Structure)
+- [For Content Contributors](https://github.com/vidick/mipstar/wiki/For-Content-Contributors)
 
 # How things work
 - [Overview](https://github.com/vidick/mipstar/wiki/Overview)
