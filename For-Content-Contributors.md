@@ -20,4 +20,5 @@ Here, `[chapter]`, `[item-type]`, and `[name]` are placeholders.
 - `[name]` is the name of the labeled item in that chapter.
 
 
+
 _Following these formats is important, as it ensures that the items are properly tagged and added to the MIP* website database._
